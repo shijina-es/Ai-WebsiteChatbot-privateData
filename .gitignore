@@ -1,0 +1,8 @@
+venv/
+crawler/pdfs/
+__pycache__/
+backend/__pycache__/
+crawler/__pycache__/
+output/pages.json
+output/input_for_embeddings.json
+output/sitemap.xml
