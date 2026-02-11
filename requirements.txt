@@ -1,0 +1,12 @@
+Flask
+Flask-Cors
+requests
+pymysql
+numpy
+python-dotenv
+PyPDF2
+beautifulsoup4
+lxml
+tqdm
+sentence-transformers
+langdetect
